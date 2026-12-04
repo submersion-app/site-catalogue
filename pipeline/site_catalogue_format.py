@@ -15,6 +15,7 @@ import json
 import re
 from datetime import date
 from pathlib import Path
+from urllib.parse import urlsplit
 
 FORMAT = 2
 
@@ -402,24 +403,45 @@ def normalise_depths(
     return depth, max_depth
 
 
+# Domains whose pages are gone, though source tags still name them:
+# dive-links.com answers 404 and is for sale (app issue #5300). The app
+# ignores them too, for catalogues built before this list.
+DEAD_WEBSITE_DOMAINS = frozenset({"dive-links.com"})
+
+
+def _on_dead_domain(address: str) -> bool:
+    # A trailing dot (the absolute form) names the same host.
+    host = (urlsplit(address).hostname or "").lower().removesuffix(".")
+    return any(host == d or host.endswith("." + d) for d in DEAD_WEBSITE_DOMAINS)
+
+
 def normalise_website(raw: str | None) -> str | None:
     """A site's website as an http(s) address, or None.
 
     The value comes from a source anyone can edit, and the app opens it
     from a button labelled "Website": anything that is not a web address
-    (tel:, mailto:, an app's own scheme) is dropped. A bare host, which
-    sources often carry, gets https.
+    (tel:, mailto:, an app's own scheme) is dropped, and so is an address
+    on a dead domain (DEAD_WEBSITE_DOMAINS). A bare host, which sources
+    often carry, gets https.
     """
     text = (raw or "").strip()
     if not text:
         return None
     if text.lower().startswith(("http://", "https://")):
-        return text
-    if _HAS_SCHEME.match(text):
+        address = text
+    elif _HAS_SCHEME.match(text):
         return None
-    if _BARE_HOST.match(text):
-        return "https://" + text
-    return None
+    elif _BARE_HOST.match(text):
+        address = "https://" + text
+    else:
+        return None
+    try:
+        dead = _on_dead_domain(address)
+    except ValueError:
+        # An address urlsplit cannot read (an unclosed "[" host) is no
+        # web address; one bad tag must not stop the build.
+        return None
+    return None if dead else address
 
 
 def osm_source_ref(site_id: str) -> str | None:
