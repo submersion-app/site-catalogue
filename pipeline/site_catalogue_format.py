@@ -410,7 +410,8 @@ DEAD_WEBSITE_DOMAINS = frozenset({"dive-links.com"})
 
 
 def _on_dead_domain(address: str) -> bool:
-    host = (urlsplit(address).hostname or "").lower()
+    # A trailing dot (the absolute form) names the same host.
+    host = (urlsplit(address).hostname or "").lower().removesuffix(".")
     return any(host == d or host.endswith("." + d) for d in DEAD_WEBSITE_DOMAINS)
 
 

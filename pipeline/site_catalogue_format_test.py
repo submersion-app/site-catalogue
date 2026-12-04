@@ -268,6 +268,7 @@ class WebsiteTest(unittest.TestCase):
             "http://www.dive-links.com/tauchplatz.php?id=482",
             "https://dive-links.com/",
             "WWW.DIVE-LINKS.COM/tauchplatz.php?id=97",
+            "http://www.dive-links.com./tauchplatz.php?id=482",
         ):
             self.assertIsNone(fmt.normalise_website(raw), raw)
         # Only that domain: a host ending in the same letters stays.
