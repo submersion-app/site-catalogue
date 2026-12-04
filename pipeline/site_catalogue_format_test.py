@@ -261,6 +261,21 @@ class WebsiteTest(unittest.TestCase):
         ):
             self.assertIsNone(fmt.normalise_website(raw), raw)
 
+    def test_a_dead_domain_is_dropped(self):
+        # dive-links.com answers 404 and is for sale, yet hundreds of
+        # OpenStreetMap tags still name it (app issue #5300).
+        for raw in (
+            "http://www.dive-links.com/tauchplatz.php?id=482",
+            "https://dive-links.com/",
+            "WWW.DIVE-LINKS.COM/tauchplatz.php?id=97",
+        ):
+            self.assertIsNone(fmt.normalise_website(raw), raw)
+        # Only that domain: a host ending in the same letters stays.
+        self.assertEqual(
+            fmt.normalise_website("https://best-dive-links.com/"),
+            "https://best-dive-links.com/",
+        )
+
     def test_a_record_keeps_only_a_web_address(self):
         def website(raw):
             return fmt.to_catalogue_record(
