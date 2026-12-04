@@ -277,6 +277,12 @@ class WebsiteTest(unittest.TestCase):
             "https://best-dive-links.com/",
         )
 
+    def test_an_address_that_cannot_be_read_is_dropped(self):
+        # urlsplit raises on an unclosed IPv6 bracket; the tag is editable,
+        # so it must drop the website, not stop the build.
+        for raw in ("https://[example.org", "[example.org/x"):
+            self.assertIsNone(fmt.normalise_website(raw), raw)
+
     def test_a_record_keeps_only_a_web_address(self):
         def website(raw):
             return fmt.to_catalogue_record(

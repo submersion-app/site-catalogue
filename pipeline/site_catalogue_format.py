@@ -435,7 +435,13 @@ def normalise_website(raw: str | None) -> str | None:
         address = "https://" + text
     else:
         return None
-    return None if _on_dead_domain(address) else address
+    try:
+        dead = _on_dead_domain(address)
+    except ValueError:
+        # An address urlsplit cannot read (an unclosed "[" host) is no
+        # web address; one bad tag must not stop the build.
+        return None
+    return None if dead else address
 
 
 def osm_source_ref(site_id: str) -> str | None:
