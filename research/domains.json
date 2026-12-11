@@ -94,7 +94,7 @@
     },
     "roatanmarinepark.org": {
       "kind": "official",
-      "reason": "Roatan Marine Park, the NGO that installs and maintains the park's dive moorings and co-manages the Bay Islands National Marine Park; its resources page links its own mooring map (Google My Maps); terms: only an app terms page with no reuse clause, bare copyright line"
+      "reason": "Roatan Marine Park, the NGO that installs and maintains the park's dive moorings and co-manages the Bay Islands National Marine Park; its resources page links its own mooring map (Google My Maps); terms: only an app terms page with no reuse clause, bare copyright line; maintainer ruling 2026-12-11: a position may be taken from the layer site by site, one mooring per named site, never the layer wholesale"
     },
     "reefbuilders.com": {
       "kind": "press",
@@ -131,6 +131,18 @@
     "beyondthecorals.com": {
       "kind": "operator",
       "reason": "Beyond the Corals, Bachelor's Beach dive centre that guides boat and shore dives; its dive sites page lists the park sites by number and letter; terms PDF covers bookings and media only, bare copyright line"
+    },
+    "roatandivecenter.com": {
+      "kind": "operator",
+      "reason": "Roatan Dive Center, runs dives from Dixon Cove and West End and publishes its own North Shore and South Shore site lists; terms: fun-diving terms cover its dive services only, no reuse clause"
+    },
+    "roatandivers.com": {
+      "kind": "operator",
+      "reason": "Roatan Divers, Sandy Bay dive operator describing its own dives; terms: booking terms cover diving services and shop conduct, no reuse clause"
+    },
+    "turquoisedivers.com": {
+      "kind": "operator",
+      "reason": "Turquoise Divers, dive operator naming northeast-coast sites in its own dive list; it reuses one description under several names, so only its site names are evidence; terms: privacy policy only, copyright footer"
     }
   },
   "cite_only": {
