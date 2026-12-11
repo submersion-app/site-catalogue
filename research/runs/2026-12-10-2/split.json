@@ -1,0 +1,14 @@
+{
+  "auto": [],
+  "queue": [
+    "research_hn_docs_retreat"
+  ],
+  "waiting": [
+    "research_hn_brick_bay_wall",
+    "research_hn_d2t",
+    "research_hn_green_pearl",
+    "research_hn_shark_bait_deep",
+    "research_hn_too_tall_too_small"
+  ],
+  "audit": []
+}

@@ -1,0 +1,440 @@
+{
+  "sites": [
+    {
+      "id": "research_hn_ankas_place",
+      "name": "Anka's Place",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3580688,
+        "lon": -86.4246496,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.3580688,
+            "lon": -86.4246496,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "types": {
+        "value": [
+          "wall"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-10"
+          }
+        ]
+      },
+      "note": "The park calls its dive mooring ANKAS. CoCo View lists the site under its full name. The mooring and the dive operator are on the south coast.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/513403491"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": false,
+        "facts": "2778deaffa206ff7fae43f58d2b72a423e8f5c085ccafb667d794b940ea09cdb"
+      }
+    },
+    {
+      "id": "research_hn_dolphins_den",
+      "name": "Dolphin's Den",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://sundiversroatan.com/roatan-diving/",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.415832,
+        "lon": -86.388312,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.415832,
+            "lon": -86.388312,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park distinguishes the main DOLPHINS DEN mooring from two other moorings for the same area. Sun Divers lists the main site as an east-end dive.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/20718301"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": false,
+        "facts": "0c8353082ee230779a5dd8f966e26627781d45a5cc171c83b7b6e4153cf800a3"
+      }
+    },
+    {
+      "id": "research_hn_inside_outside",
+      "name": "Inside Outside",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.359669,
+        "lon": -86.415775,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.359669,
+            "lon": -86.415775,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "CoCo View and the park use the same name. The park puts the mooring on the south coast, off Parrot Tree.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/20718334"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": false,
+        "facts": "c0397a64a77e458c49a313317fb56d1a063c8f9b1c125a1f2259f05bd810f349"
+      }
+    },
+    {
+      "id": "research_hn_johns_spot",
+      "name": "John's Spot",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3336628,
+        "lon": -86.473032,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.3336628,
+            "lon": -86.473032,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "types": {
+        "value": [
+          "wall"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-10"
+          }
+        ]
+      },
+      "note": "CoCo View's spelling resolves the zeros in the park's J0HN'S SP0T label. The park puts the mooring off the south coast near Barefoot Cay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/20718227"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": false,
+        "facts": "a6f2e9391a805eb2707b4f5742d6580f11119b59ce609aa1b16956def3b28890"
+      }
+    },
+    {
+      "id": "research_hn_rock_star",
+      "name": "Rock Star",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://sundiversroatan.com/2022/07/13/best-dive-sites-in-roatan/",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3887724,
+        "lon": -86.4612887,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.3887724,
+            "lon": -86.4612887,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "types": {
+        "value": [
+          "wall"
+        ],
+        "sources": [
+          {
+            "url": "https://sundiversroatan.com/2022/07/13/best-dive-sites-in-roatan/",
+            "read": "2026-12-10"
+          }
+        ]
+      },
+      "note": "The park marks ROCK STAR off Crawfish Rock and Sun Divers lists Rockstar on the north coast near Pristine Bay. The park has a separate mooring called Garden of Eden.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/513403402"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": false,
+        "facts": "8ca9978ca9dc660e400b0d13c02796f4dc080706b3a46067c99572809310a634"
+      }
+    },
+    {
+      "id": "research_hn_verns_drop_off",
+      "name": "Vern's Drop Off",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://sundiversroatan.com/roatan-diving/",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.30919,
+        "lon": -86.596117,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.30919,
+            "lon": -86.596117,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "Sun Divers names this site on a West End drift route that also visits Dixies. The selected park pin is VERN'S DROPOFF.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/20718627"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": false,
+        "facts": "ce11fbae3a2c55e72fdb590b038c9f600309c45aa48d7fdb396fef5f21fec955"
+      }
+    }
+  ],
+  "withdrawn_curated": []
+}

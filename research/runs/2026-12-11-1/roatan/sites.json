@@ -1,0 +1,407 @@
+{
+  "sites": [
+    {
+      "id": "research_hn_fuego_del_mar",
+      "name": "Fuego del Mar",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.turquoisedivers.com/courses/dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.412513,
+        "lon": -86.39427,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.412513,
+            "lon": -86.39427,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park labels the northeastern dive mooring FUEG0 DEL MAR. Turquoise Divers names the site Fuego de mar. The operator repeats the same dive description under multiple sites, so the site name is the only fact taken from its page.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718301"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "d8f91874e8205e84929574c88028510beecda16fdafd8503f41326c66cc23414"
+      }
+    },
+    {
+      "id": "research_hn_litas_hole",
+      "name": "Lita's Hole",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3193349,
+        "lon": -86.4946389,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.3193349,
+            "lon": -86.4946389,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "Roatan Dive Center lists Litas Hole off Dixon Cove and Mahogany Bay. The park labels the matching Mahogany Bay mooring LITA'S HOLE / DIRTY DOG.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/1191313030"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "dd56344f42028d3fa6f676571cfa66b83b556e300b811039415797b51959cc59"
+      }
+    },
+    {
+      "id": "research_hn_maccallum_girls",
+      "name": "MacCallum Girls",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.328434,
+        "lon": -86.482153,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.328434,
+            "lon": -86.482153,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park says MACCALLUM GIRLS and places the mooring off Brick Bay. Roatan Dive Center uses Malcullums Girls in its Dixon Cove and Mahogany Bay group, alongside Brick Bay Wall.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/154901492"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "313f52ac89718dc1cfc3fa8e764f8dae0bcd586466699ac87f34647b208c1f41"
+      }
+    },
+    {
+      "id": "research_hn_pillar_coral",
+      "name": "Pillar Coral",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/west-end-roatan-dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3262758,
+        "lon": -86.5808595,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.3262758,
+            "lon": -86.5808595,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "Roatan Dive Center names Pillar Coral in its Sandy Bay list. The park labels the Sandy Bay dive mooring PILLAR C0RAL.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403405"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "2c044b9e7ba3fb458a22530273d6d781b0deec24a4194398d05abaf71683ca6d"
+      }
+    },
+    {
+      "id": "research_hn_satoshis_grave",
+      "name": "Satoshi's Grave",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scuba.shop/satoshi-grave",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.378712,
+        "lon": -86.47934,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.378712,
+            "lon": -86.47934,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "Scuba Shop identifies this as a dive site it named. The coordinate is the independently listed park mooring off Palmetto.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403402"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "32a87cab555d46f7fc96f3d349f7e5f0d7cbb64ae5d82056ea002721d0be4109"
+      }
+    },
+    {
+      "id": "research_hn_sponges_wall",
+      "name": "Sponges Wall",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.turquoisedivers.com/courses/dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.4035467,
+        "lon": -86.4207345,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.4035467,
+            "lon": -86.4207345,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park labels the northeastern dive mooring SPONGES in its Milton sector. Turquoise Divers uses Sponges Wall. The operator repeats the same dive description under multiple sites, so the site name is the only fact taken from its page.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/156933764"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "e45815e998ecb4db5062f26d827291ae1fbdbe601cf1bca817edf46b2471f6d0"
+      }
+    }
+  ],
+  "withdrawn_curated": []
+}
