@@ -1,0 +1,73 @@
+{
+  "sites": [
+    {
+      "id": "research_hn_the_bight",
+      "name": "The Bight",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://kotosadventures.com/dive-trips/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.2983741,
+        "lon": -86.6005225,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.2983741,
+            "lon": -86.6005225,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this dive mooring THE BIGHT. KOTOS names The Bight in its Octopus Acre dive description, where it places Octopus Acre on the adjoining wall. The park point is about 160 m from the shipped Blue Channel point.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718627",
+            "way/513403404"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "c752e8ea345723ba078b3cdd7c4b01db04f5fdd589af66a6c51653ec1dff3f87"
+      }
+    }
+  ],
+  "withdrawn_curated": []
+}

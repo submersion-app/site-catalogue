@@ -1,0 +1,180 @@
+{
+  "counting": {
+    "ameddivecenter.com": {
+      "kind": "operator",
+      "reason": "first-hand: Amed Dive Center, boat and shore dives on the Tulamben coast; terms: none found, bare copyright line"
+    },
+    "amedjepundivers.com": {
+      "kind": "operator",
+      "reason": "first-hand: Amed Jepun Divers, guides Tulamben and Kubu dives; terms: none found, bare copyright line"
+    },
+    "balidiving.co": {
+      "kind": "operator",
+      "reason": "first-hand: Pebble & Fins dive resort, guides Tulamben and Kubu dives; terms: none found, bare copyright line"
+    },
+    "berwickshiremarinereserve.org.uk": {
+      "kind": "official",
+      "reason": "official: Berwickshire Marine Reserve, the charity that runs the St Abbs and Eyemouth voluntary marine reserve; terms: none found, no copyright notice beyond photo credits"
+    },
+    "bsac.com": {
+      "kind": "club",
+      "reason": "club write-up: British Sub-Aqua Club blog piece by a member who dived the site; terms: website disclaimer covers accuracy only, bare copyright line"
+    },
+    "divernet.com": {
+      "kind": "press",
+      "reason": "dive press: Diver magazine wreck tours and trip reports; terms: no terms of use, footer all-rights-reserved line and a fair-use disclaimer (maintainer: counting, 2026-11-16)"
+    },
+    "freedivers.co.uk": {
+      "kind": "club",
+      "reason": "first-hand: Freedivers UK freediving school trip report; terms: T&Cs cover course bookings only, footer copyright line with 'All Rights Reserved'"
+    },
+    "idive.org.uk": {
+      "kind": "club",
+      "reason": "first-hand: Ipswich Dive Club (BSAC) trip reports; terms: none found, footer copyright line with 'All rights reserved'"
+    },
+    "indopacificimages.com": {
+      "kind": "press",
+      "reason": "dive press: photographer and author Don Silcock's dive guides; terms: none found, footer copyright line ('All Rights Reserved', no reuse clause)"
+    },
+    "jncc.gov.uk": {
+      "kind": "official",
+      "reason": "official: Joint Nature Conservation Committee survey station records (MNCR/MBNE diver surveys); terms: Open Government Licence v3 per the data.gov.uk dataset page"
+    },
+    "juergenfreund.com": {
+      "kind": "press",
+      "reason": "first-hand: Tubbataha dive logs (2009) by a marine photographer who dived these sites, one with a GPS fix; terms: none found, bare copyright line in footer"
+    },
+    "lembehresort.com": {
+      "kind": "operator",
+      "reason": "first-hand: Lembeh Island dive resort that runs these dives; its own interactive site map and per-site pages; terms page covers bookings only, footer is a bare all-rights-reserved line"
+    },
+    "marinequest.co.uk": {
+      "kind": "operator",
+      "reason": "first-hand: Marine Quest, Eyemouth dive charter that runs these dives; terms: booking terms only, bare copyright line"
+    },
+    "masterliveaboards.com": {
+      "kind": "operator",
+      "reason": "first-hand: Master Liveaboards runs Philippine Siren trips in Tubbataha; its itinerary PDF describes the sites and carries the park's dive site and mooring map; terms: booking conditions only, bare copyright line"
+    },
+    "scuba-junkie.com": {
+      "kind": "operator",
+      "reason": "first-hand: Mabul-based dive operator running Sipadan, Mabul and Kapalai dives; terms: none found, bare all-rights-reserved copyright line"
+    },
+    "seadoors-liveaboard.com": {
+      "kind": "operator",
+      "reason": "first-hand: Seadoors liveaboard runs Tubbataha trips and names the sites it dives; terms: booking and affiliate conditions only, bare copyright line"
+    },
+    "seaventuresdive.com": {
+      "kind": "operator",
+      "reason": "first-hand: Seaventures dive rig operator off Mabul, runs Sipadan dives; terms: none found, bare all-rights-reserved copyright line"
+    },
+    "stabbsdiving.com": {
+      "kind": "operator",
+      "reason": "first-hand: St Abbs Diving (Pathfinder), St Abbs dive charter; terms: booking terms only, bare copyright line"
+    },
+    "tulamben.com": {
+      "kind": "operator",
+      "reason": "first-hand: Tauch Terminal Resort, Tulamben dive operator; terms: booking terms only, bare copyright line"
+    },
+    "tulambenwreckdivers.com": {
+      "kind": "operator",
+      "reason": "first-hand: Tulamben Wreck Divers, Tulamben shore dive operator; terms: booking terms only, no reuse clause, bare copyright line"
+    },
+    "twofishdivers.com": {
+      "kind": "operator",
+      "reason": "first-hand: dive operator with a resort on Lembeh Island; names its sites in text and on its own dive site map image; no terms page, only a privacy and cookies PDF and a bare copyright line"
+    },
+    "tynesidebsac.co.uk": {
+      "kind": "club",
+      "reason": "first-hand: BSAC Tyneside 114 club dive logs from Seahouses; terms: none found, bare copyright line in footer"
+    },
+    "xray-mag.com": {
+      "kind": "press",
+      "reason": "dive press: X-Ray Mag travel feature on St Abbs and Eyemouth by a photographer who dives there; terms: about and trading-terms pages put no limit on reuse, bare copyright line"
+    },
+    "roatanmarinepark.org": {
+      "kind": "official",
+      "reason": "Roatan Marine Park, the NGO that installs and maintains the park's dive moorings and co-manages the Bay Islands National Marine Park; its resources page links its own mooring map (Google My Maps); terms: only an app terms page with no reuse clause, bare copyright line"
+    },
+    "reefbuilders.com": {
+      "kind": "press",
+      "reason": "reef and aquarium magazine; guest writer's first-hand Roatan dive site profiles from 2017; terms: no terms page found, bare copyright line"
+    },
+    "cocoviewresort.com": {
+      "kind": "operator",
+      "reason": "CoCo View Resort, dive resort on the south coast that runs these dives; terms: none found, bare copyright line"
+    },
+    "anthonyskey.com": {
+      "kind": "operator",
+      "reason": "Anthony's Key Resort, Sandy Bay dive resort that sank and dives the Odyssey; terms: none beyond a privacy policy, all-rights-reserved footer with no reuse clause"
+    },
+    "sundiversroatan.com": {
+      "kind": "operator",
+      "reason": "Sun Divers, West End dive centre writing about its own dives; terms: none beyond a privacy policy, all-rights-reserved footer with no reuse clause"
+    },
+    "kotosadventures.com": {
+      "kind": "operator",
+      "reason": "KOTOS Adventures, West End dive centre listing its dive trips; terms: none found, all-rights-reserved footer; some site texts match Splash Inn's word for word"
+    },
+    "roatansplashinn.com": {
+      "kind": "operator",
+      "reason": "Splash Inn Dive Resort, West End dive resort listing the sites it dives; terms: none beyond a privacy policy, bare copyright line"
+    },
+    "scuba.shop": {
+      "kind": "operator",
+      "reason": "Scuba Shop, Roatan dive centre near Pristine Bay that books and guides the shark dive; terms: none found"
+    },
+    "stinapabonaire.org": {
+      "kind": "official",
+      "reason": "STINAPA Bonaire, the foundation that manages the Bonaire National Marine Park for the island government; its marine park page carries the park folder with the numbered dive site map and access table; terms page is empty, bare copyright line"
+    },
+    "beyondthecorals.com": {
+      "kind": "operator",
+      "reason": "Beyond the Corals, Bachelor's Beach dive centre that guides boat and shore dives; its dive sites page lists the park sites by number and letter; terms PDF covers bookings and media only, bare copyright line"
+    },
+    "roatandivecenter.com": {
+      "kind": "operator",
+      "reason": "Roatan Dive Center operates dives from West End and Dixon Cove and names its South Shore dive sites. Its three linked policy pages cover dive bookings, courses and excursions. The other legal page covers privacy."
+    },
+    "turquoisedivers.com": {
+      "kind": "operator",
+      "reason": "Turquoise Divers runs dive trips from the north shore and publishes its own list of dives. The linked legal page covers privacy, and the footer has a copyright notice."
+    }
+  },
+  "cite_only": {
+    "aroundus.com": "aggregator of map points; CC BY-SA 3.0, cannot join the ODbL database",
+    "bali.com": "travel directory (Bali.Card app); read only",
+    "divebuddy.com": "directory of user-entered sites; terms allow personal use only",
+    "diveplannerpro.com": "mirror of directory pages; terms forbid reproduction",
+    "divesitedirectory.co.uk": "directory of UK dive sites; compilation, never confirms anything",
+    "divessi.com": "agency directory; no terms of use, German database right likely",
+    "finstrokes.com": "directory of shore dives with user ratings; compilation, never confirms anything",
+    "padi.com": "agency directory; terms forbid copying",
+    "scubaspotadvisor.com": "directory of dive spots; terms forbid reproduction",
+    "sygic.com": "travel app; terms allow personal, non-commercial use only",
+    "underwaterphotography.com": "user-submitted dive site directory; read only",
+    "waypoints.ph": "directory of dive sites; no terms, a bare copyright line",
+    "yachtway.com": "aggregator of map points; terms silent, no dive coordinates",
+    "zentacle.com": "directory of user-entered sites; terms forbid copying and scraping",
+    "harpsguidetobonaire.com": "a family's compiled Bonaire guide; its dive site table mixes coordinate formats and several figures are plainly wrong (other islands, the Netherlands), so it reads as a compilation; no terms found",
+    "duikersgids.nl": "subscription dive spot directory with user logbook entries; directory, never confirms anything",
+    "infobonaire.com": "tourism directory and guide to Bonaire; compilation, never confirms anything"
+  },
+  "never": {
+    "atlantishotel.com": "liveaboard operator (Atlantis Azores/Adventurer); its legal page forbids copying or reproducing any website material without written consent",
+    "dan.org": "terms forbid reproduction, distribution or republication of site content (Alert Diver articles)",
+    "diveboard.com": "proprietary",
+    "diveconcepts.com": "legal notice requires prior written permission to reproduce or reuse texts",
+    "panda.org": "WWF blog; text under CC BY-NC 4.0, which cannot join an ODbL database",
+    "scubaverse.com": "dive magazine; terms forbid copying, publication or redistribution of content without written permission",
+    "siddhartha-bali.com": "terms of use forbid copying, reproducing or compiling site content into a database",
+    "sovereigndiving.co.uk": "Seahouses dive operator; its terms of use state that reproduction is prohibited (site list also quotes a guidebook)",
+    "starfish.ch": "first-hand travelogue; its author objects to copying of her texts and maps (maintainer, 2026-11-16)",
+    "wannadive.net": "all rights reserved",
+    "whittlespublishing.com": "guidebook (Wrecks and Reefs of South East Scotland) sample PDF",
+    "wikivoyage.org": "CC BY-SA, cannot join an ODbL database",
+    "wrecksite.eu": "proprietary",
+    "bonaireisland.com": "Tourism Corporation Bonaire; terms reserve all rights, allow personal use only and forbid copying or redistribution for commercial purposes without written permission",
+    "frankosmaps.com": "map publisher (Franko's Bonaire dive map); a chart's set of positions, the map that operator brochures reprint with permission"
+  }
+}

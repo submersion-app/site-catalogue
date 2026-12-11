@@ -1,0 +1,434 @@
+{
+  "sites": [
+    {
+      "id": "research_hn_brick_bay_wall",
+      "name": "Brick Bay Wall",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3297608,
+        "lon": -86.480824,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.3297608,
+            "lon": -86.480824,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The operator lists this dive in its Dixon Cove and Mahogany Bay group. The park has a separately named dive mooring on the outer side of Brick Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/1191313029",
+            "way/233924279"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": true,
+        "facts": "9bcf7d0ef1b1d31da37a73d25fbe525c27627f53c10736ebf88048586271a6a9"
+      }
+    },
+    {
+      "id": "research_hn_d2t",
+      "name": "D2T",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.320339,
+        "lon": -86.492794,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.320339,
+            "lon": -86.492794,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "Both sources give the same site name on the south shore. The park lists the point as a dive mooring in the Mahogany Bay group.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/1191313030"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": true,
+        "facts": "07cee58474c2de5b4536bb116ff9d3be30a08dcf023d1006883c87ad741f6d9b"
+      }
+    },
+    {
+      "id": "research_hn_docs_retreat",
+      "name": "Doc's Retreat",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.337241,
+        "lon": -86.470004,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.337241,
+            "lon": -86.470004,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park and CoCo View use the same site name. The park mooring is about 158 m from the pending Mary's Place point.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/154929413"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": true,
+        "facts": "6b67d0026656ececdcc7140e6f36b1afa7faafa8a57efa145783463e410f8777"
+      }
+    },
+    {
+      "id": "research_hn_green_pearl",
+      "name": "Green Pearl",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://roatandivers.com/blog/the-best-dive-sites-in-roatan",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.334912,
+        "lon": -86.571379,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.334912,
+            "lon": -86.571379,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "types": {
+        "value": [
+          "wall"
+        ],
+        "sources": [
+          {
+            "url": "https://roatandivers.com/blog/the-best-dive-sites-in-roatan",
+            "read": "2026-12-10"
+          }
+        ]
+      },
+      "note": "Roatan Divers describes this wall dive in Sandy Bay separately from Zack's Patch. The park distinguishes the two moorings. Green Pearl is the one farther east.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/20718857"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": true,
+        "facts": "df77d03ff7fc1bd3b32d401fdee595077052071820b5de1ee6a8dbf128a550d1"
+      }
+    },
+    {
+      "id": "research_hn_shark_bait_deep",
+      "name": "Shark Bait Deep",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.321839,
+        "lon": -86.485385,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.321839,
+            "lon": -86.485385,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The operator lists the Deep site on the south shore. The park distinguishes its Brick Bay mooring from the separately named Shark Bait Shallow mooring farther west.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/152303958"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": true,
+        "facts": "535d6acae48aeecf0d441d88c038d2eac9970287a4edfaeddef2330e84b636f6"
+      }
+    },
+    {
+      "id": "research_hn_too_tall_too_small",
+      "name": "Too Tall Too Small",
+      "area": "Roatán",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-10"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-10"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3575001,
+        "lon": -86.4266482,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-10",
+            "lat": 16.3575001,
+            "lon": -86.4266482,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "types": {
+        "value": [
+          "wall"
+        ],
+        "sources": [
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-10"
+          }
+        ]
+      },
+      "note": "The park and Roatan Dive Center use Too Tall Too Small. CoCo View spells both adjectives Two. The park gives this wall dive a separate south-coast mooring about 222 m from the Anka’s Place entry.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "way/513403491"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-10",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-10",
+        "agrees": true,
+        "facts": "c333277b38d7f62445b21e53ac779f002c173d709b30b9f7e7c1b5d885cee568"
+      }
+    }
+  ],
+  "withdrawn_curated": []
+}
