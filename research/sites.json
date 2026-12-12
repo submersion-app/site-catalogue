@@ -1435,8 +1435,8 @@
       "note": "Position is the Roatan Marine Park mooring for this site, from the park's own Google My Maps layer (linked as its dive site map on the park's resources page; the layer holds the park's mooring spreadsheet, with North and West columns that match the pin geometry). Park spreadsheet name GOLDCHAIN REEF, area label french key. CoCo View gives the reef top from 10 ft and warns of surge on it; it gives no maximum.",
       "review": {
         "state": "approved",
-        "date": "2026-11-17",
-        "by": "auto"
+        "date": "2026-12-11",
+        "by": "maintainer"
       },
       "withdrawn": null,
       "checks": [
@@ -1576,8 +1576,8 @@
       "note": "Position is the Roatan Marine Park mooring for this site, from the park's own Google My Maps layer (linked as its dive site map on the park's resources page; the layer holds the park's mooring spreadsheet, with North and West columns that match the pin geometry). Reef Builders wrote its figure as degrees.minutes.thousandths with dots (for example 16.18.824 N); it is recorded here with a space in place of the first dot, digits unchanged. It lies within a few metres of the park mooring, so the writer most likely took it at the same buoy, or from the park's list; the two figures are written in different forms but may not be independent. A diver logbook lead said the park's pin here is the Mangrove Bight buoy, with no separate buoy for the hole itself; the dive starts from this mooring either way. Depths: Reef Builders 30 to 130 ft, Sun Divers 20 ft to a keyhole at about 150 ft; Splash Inn's 40 to 100 ft is the chute itself, not the dive's range, and is left out. Park mooring depth (15 ft) not used as a site depth.",
       "review": {
         "state": "approved",
-        "date": "2026-11-17",
-        "by": "auto"
+        "date": "2026-12-11",
+        "by": "maintainer"
       },
       "withdrawn": null,
       "checks": [
@@ -1753,8 +1753,8 @@
       "note": "Position is the Roatan Marine Park mooring for this site, from the park's own Google My Maps layer (linked as its dive site map on the park's resources page; the layer holds the park's mooring spreadsheet, with North and West columns that match the pin geometry). Reef Builders wrote its figure as degrees.minutes.thousandths with dots (for example 16.18.824 N); it is recorded here with a space in place of the first dot, digits unchanged. It lies within a few metres of the park mooring, so the writer most likely took it at the same buoy, or from the park's list; the two figures are written in different forms but may not be independent. The park spreadsheet spells it LIGHTH0USE with a zero. About 525 m from the catalogue's Half Moon Bay Wall.",
       "review": {
         "state": "approved",
-        "date": "2026-11-17",
-        "by": "auto"
+        "date": "2026-12-11",
+        "by": "maintainer"
       },
       "withdrawn": null,
       "checks": [
@@ -1996,8 +1996,8 @@
       "note": "Position is the Roatan Marine Park mooring for this site, from the park's own Google My Maps layer (linked as its dive site map on the park's resources page; the layer holds the park's mooring spreadsheet, with North and West columns that match the pin geometry). Park spreadsheet name MR BUD, area label french key. CoCo View gives the stern at 60 ft and the cabin roof at 45 ft.",
       "review": {
         "state": "approved",
-        "date": "2026-11-17",
-        "by": "auto"
+        "date": "2026-12-11",
+        "by": "maintainer"
       },
       "withdrawn": null,
       "checks": [
@@ -2409,8 +2409,8 @@
       "note": "Position is the Roatan Marine Park mooring for this site, from the park's own Google My Maps layer (linked as its dive site map on the park's resources page; the layer holds the park's mooring spreadsheet, with North and West columns that match the pin geometry). Park spreadsheet name SHALLOW SEAQUEST; the park's DEEP SEAQUEST mooring lies about 400 m south and is a separate site. Reef Builders gives a figure for Sea Quest Shallow with a longitude of 86.69 (minutes over 59), so it is not usable and not recorded. Reef Builders gives the reef top at 6 m and the sand at 15 m.",
       "review": {
         "state": "approved",
-        "date": "2026-11-17",
-        "by": "auto"
+        "date": "2026-12-11",
+        "by": "maintainer"
       },
       "withdrawn": null,
       "checks": [
@@ -6338,6 +6338,2528 @@
         "date": "2026-11-18",
         "agrees": true,
         "facts": "0f2b9be48aaf71bc903f4b29ec3d19a98c93260c318b03f95ee050637a963541"
+      }
+    },
+    {
+      "id": "research_hn_candelas_zen",
+      "name": "Candela's Zen",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://sundiversroatan.com/marine-conservation/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.331776,
+        "lon": -86.572707,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.331776,
+            "lon": -86.572707,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Sandy Bay mooring CANDELAS ZEN. Sun Divers lists it among its adopted sites, beside the Anthony's Key channel.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718857"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "a873b0cf89fda93a7af49602052b981f1da81f1e15ed2f0334bb350ac3792361"
+      }
+    },
+    {
+      "id": "research_hn_kaylees_daydream",
+      "name": "Kaylee's Daydream",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://roatandivers.com/blog/night-diving-in-roatan",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/mayan-princess-report-review.542455/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.274678,
+        "lon": -86.602665,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.274678,
+            "lon": -86.602665,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West Bay mooring. Roatan Divers lists it among its west-side night dives, and a ScubaBoard report dived it from the beach at West Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403430"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "13bb5928c5a312de6356bbdb4936a8fc13da6d6074166e88bb0872e849d807a9"
+      }
+    },
+    {
+      "id": "research_hn_marilyns_front_porch",
+      "name": "Marilyn's Front Porch",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3258194,
+        "lon": -86.4823782,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.3258194,
+            "lon": -86.4823782,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Brick Bay mooring MARILYN'S. Roatan Dive Center lists Marilyn's Front Porch in its Dixon Cove and Mahogany Bay section, beside Brick Bay Wall and MacCallum Girls; the park name is the short form. A separate park pin, MARILYN'S MYSTERY, is in West Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/152303958"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "7a75e4d832499a57ede0ec38d3ed82d94168ae4751681841a08f62ecc79721ec"
+      }
+    },
+    {
+      "id": "research_hn_the_labyrinth",
+      "name": "The Labyrinth",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://xray-mag.com/content/honduras-roatan",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://turtlestravel.com/diving-roatan-subway-watersports/",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/turquoise-bay-resort-im-here-now-and-really-liking-it.565188/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.4063394,
+        "lon": -86.4122134,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.4063394,
+            "lon": -86.4122134,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park has two pins for this Milton Bight site, LABYRINTH and LABYRITH, about 290 m apart; this entry takes the first. X-Ray Mag, a travel blog and a ScubaBoard report all dived it from Turquoise Bay on the north-east shore.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "distinct_from": [
+        "research_hn_underground"
+      ],
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513638008"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "abba09557302434bd1eef40e6a98171ecb5ecdd6e644a3abea034b56a9f92dbd"
+      }
+    },
+    {
+      "id": "research_hn_saayas_reef",
+      "name": "Saaya's Reef",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://roatandivers.com/conservation-rd",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://sundiversroatan.com/marine-conservation/",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/RoatanDivers_WestEnd_report_10068.html",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.302754,
+        "lon": -86.598121,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.302754,
+            "lon": -86.598121,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West End mooring SAAYA'S. Roatan Divers sponsored the name, Sun Divers lists it as adopted, and an Undercurrent reader dived it from West End.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "distinct_from": [
+        "research_hn_el_aquario",
+        "research_hn_anguss_aquarium"
+      ],
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718627"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "b54aeec99e396f37cd2d8d1a4e281809f36b2b6099f517a50718a84609939fe0"
+      }
+    },
+    {
+      "id": "research_hn_anguss_aquarium",
+      "name": "Angus's Aquarium",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://roatandivers.com/conservation",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.301813,
+        "lon": -86.598984,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.301813,
+            "lon": -86.598984,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West End mooring. Roatan Divers lists it among its adopted sites and its snorkel stops.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "distinct_from": [
+        "research_hn_el_aquario",
+        "research_hn_saayas_reef"
+      ],
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718627"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "01d926f4bef53b8b20407cab6c9e112416d67acdcb6bbc58654335ba6347b7dd"
+      }
+    },
+    {
+      "id": "research_hn_gerris_gem",
+      "name": "Gerri's Gem",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://roatandivers.com/conservation-rd",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.31278,
+        "lon": -86.59357,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.31278,
+            "lon": -86.59357,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West End mooring. Roatan Divers lists it among the park mooring names its staff and guests sponsored, without placing it further than Roatan.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718627"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "d659162af0d04f2ce69e8c2d3d09207f97db514d660dea3494959ed1ca0a5799"
+      }
+    },
+    {
+      "id": "research_hn_el_aquario",
+      "name": "El Aquario",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://reefbuilders.com/2017/05/29/seven-dive-sites-roatan",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://sundiversroatan.com/marine-conservation/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.302343,
+        "lon": -86.598256,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.302203,
+            "lon": -86.598229,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          },
+          {
+            "url": "https://reefbuilders.com/2017/05/29/seven-dive-sites-roatan",
+            "read": "2026-12-11",
+            "lat": 16.302483,
+            "lon": -86.598283
+          }
+        ]
+      },
+      "note": "The park names this West End mooring SHALLOW EL AQUARIO. Reef Builders states a figure for El Aquario about 30 m from the pin, so the position is confirmed by two figures; Sun Divers lists Shallow Aquario among its adopted sites.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "distinct_from": [
+        "research_hn_saayas_reef",
+        "research_hn_anguss_aquarium"
+      ],
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718627"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "3f70619f85cd45a618437baf6b323a7fdf5b8c33a3744e3184678e4968081a88"
+      }
+    },
+    {
+      "id": "research_hn_dixies",
+      "name": "Dixies",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://roatansplashinn.com/en/diving/dive-sites/half-moon-bay-wall",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/trip-report-april-5-13-west-end.452806/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.306459,
+        "lon": -86.59742,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.306459,
+            "lon": -86.59742,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West End mooring. Splash Inn puts the Dixies mooring on the Half Moon Bay wall, and a ScubaBoard report dived it from West End.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718627"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "2b8fe073b4b8c4a7ab6206f9eabc17f1577c8e701b7de493509b88f878214c8b"
+      }
+    },
+    {
+      "id": "research_hn_the_chiefs_quarters",
+      "name": "The Chief's Quarters",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://roatanclearwater.com/dive-sites/",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://roatandivers.com/blog/night-diving-in-roatan",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://sundiversroatan.com/2021/11/23/the-story-of-the-chiefs-quarters/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.2943301,
+        "lon": -86.6021079,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.2943301,
+            "lon": -86.6021079,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this mooring between West End and West Bay. Clearwater Adventures puts it a few minutes from its West Bay dock, Roatan Divers lists it among its west-side night dives, and Sun Divers tells the story of the site.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403404",
+            "way/513403417"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "7f05475b6b5ba029902fb95de86bc66e12e1325d1288e2dd8b294ee6c6a6367a"
+      }
+    },
+    {
+      "id": "research_hn_sea_quest_deep",
+      "name": "Sea Quest Deep",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivingnativesons.com/fun-dives-1",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://roatandivers.com/blog/coral-reef-restoration-program",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/mayan-princess-report-review.542455/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.28713,
+        "lon": -86.60368,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.28713,
+            "lon": -86.60368,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West End mooring DEEP SEAQUEST, about 420 m from Sea Quest Shallow. Native Sons lists Deep Sea Quest among its West End marine park dives, and Roatan Divers names it as a coral nursery site.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403426"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "0d703e8e9187d381fd49b6c8daf4994b175a219f80d8a807ddc626d92adf00ec"
+      }
+    },
+    {
+      "id": "research_hn_valley_of_the_kings",
+      "name": "Valley of the Kings",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/CoCoView_report_4100.html",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/coco-view-trip-report.115673/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.350948,
+        "lon": -86.4378207,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.350948,
+            "lon": -86.4378207,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this French Cay mooring VALLEY OF KINGS. Roatan Dive Center lists it in its French Cay section, and divers based at CoCo View report it.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/156933760"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "971d067cc2ef221669cb2e93a6c39f4ced9aa58e1e0f00575d9cff8fba4bb052"
+      }
+    },
+    {
+      "id": "research_hn_french_cay_cut",
+      "name": "French Cay Cut",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.cocoviewresort.com/diving/divesites/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3502043,
+        "lon": -86.4460447,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.3502043,
+            "lon": -86.4460447,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this mooring FRENCH KEY CUT. Roatan Dive Center lists French Cay Cut in its French Cay section, and CoCo View lists it among its sites.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718821"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "0061f83e725cfb580167b030ce8f79e3cfa4320d283ba2926eaf9aade3eaef0a"
+      }
+    },
+    {
+      "id": "research_hn_osmans_reef",
+      "name": "Osman's Reef",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.34854,
+        "lon": -86.44871,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.34854,
+            "lon": -86.44871,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this French Cay mooring. Roatan Dive Center lists Osmans Reef in its French Cay section.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718821"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "a77d32e445501ea830d597c228889f5ee5d77f1f778858b2633faaeb47b0a3fd"
+      }
+    },
+    {
+      "id": "research_hn_40_foot_point",
+      "name": "40 Foot Point",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/CoCoView_report_4100.html",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/RoatanSeasideDivers_Roatan_report_12892.html",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3522124,
+        "lon": -86.4354044,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.3522124,
+            "lon": -86.4354044,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this French Cay mooring 40FT POINT. Roatan Dive Center lists it in its French Cay section, and Undercurrent readers based at CoCo View and French Cay report it.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/156933763"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "88eda7f4d1995ec0321134b40da6702e10be961ddaa7f455be6300edb99b767b"
+      }
+    },
+    {
+      "id": "research_hn_bens_clubhouse",
+      "name": "Ben's Clubhouse",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.roatandivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.354928,
+        "lon": -86.437542,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.354928,
+            "lon": -86.437542,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this French Cay mooring BENS CLUBHOUSE. Roatan Dive Center lists Ben's Club House in its French Cay section.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/156933763"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "df46665f89ed90b1fb82145254fa2dfec8fa55c380e789cd48426ac222bed35a"
+      }
+    },
+    {
+      "id": "research_hn_three_brothers",
+      "name": "Three Brothers",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/mayan-princess-report-review.542455/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.2908213,
+        "lon": -86.6042585,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.2908213,
+            "lon": -86.6042585,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West End mooring 3 BROTHERS. A ScubaBoard report lists Three Brothers among its west and north-west dives from West Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403426"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "a47de16faeefd0bfc400a329690afad73f0b4c28787e050c2861e067e4a97724"
+      }
+    },
+    {
+      "id": "research_hn_alices_wonderland",
+      "name": "Alice's Wonderland",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/mayan-princess-report-review.542455/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.288851,
+        "lon": -86.604384,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.288851,
+            "lon": -86.604384,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West End mooring. A ScubaBoard report lists it among its west and north-west dives from West Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403426"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "6b0b32ed2de96103cdcbfcee62bb02728b5c2ee35f4aeabfdf39212ee1f1ccfa"
+      }
+    },
+    {
+      "id": "research_hn_mickeys",
+      "name": "Mickey's",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/RoatanDivers_WestEnd_report_10068.html",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.2972915,
+        "lon": -86.6025205,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.2972915,
+            "lon": -86.6025205,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West End mooring MICKEYS. An Undercurrent reader lists Mickey's among the sites dived from West End.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403404"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "cabdbc6db560a94b0e6de1fe68d8796c800155057ea9257fb927d14a1e04478c"
+      }
+    },
+    {
+      "id": "research_hn_chloes_coral",
+      "name": "Chloe's Coral",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/mayan-princess-report-review.542455/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.2770903,
+        "lon": -86.6034941,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.2770903,
+            "lon": -86.6034941,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West Bay mooring CHL0E'S C0RAL. A ScubaBoard report dived Chloe's Coral from the beach at West Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403430"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "6283838bf0e5478ea9783d6b0727f14d616c5e0b41f919d8b0ece1b1e3285c2c"
+      }
+    },
+    {
+      "id": "research_hn_tabyana",
+      "name": "Tabyana",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/mayan-princess-report-review.542455/",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://divernet.com/world-dives/underwater-delights-around-roatan-in-the-bay-islands-of-honduras/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.2841958,
+        "lon": -86.6045397,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.2841958,
+            "lon": -86.6045397,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this West Bay mooring TABYANNAS. A ScubaBoard report dived Tabyana from West Bay, and Divernet names a Tavianna's Wall on Roatan.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403426"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "5e09b7a0f9ad75352e0a83b4083f4f71e31008c725c9292da7bae9a803b6b00c"
+      }
+    },
+    {
+      "id": "research_hn_underground",
+      "name": "Underground",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.turquoisedivers.com/courses/dive-sites",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/turquoise-bay-resort-im-here-now-and-really-liking-it.565188/",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/roatan-2014-turquoise-bay-trip-report.490868/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.4063855,
+        "lon": -86.413394,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.4063855,
+            "lon": -86.413394,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Milton Bight mooring. Turquoise Divers describes the Underground swim-through off Turquoise Channel, and ScubaBoard reports dived it from Turquoise Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "distinct_from": [
+        "research_hn_the_labyrinth"
+      ],
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513638008"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "6ce43fbf56825782bf9c0e2e9570a57905f46a693fdbc09899d5f3493282c6b3"
+      }
+    },
+    {
+      "id": "research_hn_sea_star_wall",
+      "name": "Sea Star Wall",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/turquoise-bay-resort-im-here-now-and-really-liking-it.565188/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.4001613,
+        "lon": -86.4304459,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.4001613,
+            "lon": -86.4304459,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this north-east mooring SEASTAR WALL, about 150 m from SEASTAR CHANNEL. A ScubaBoard report dived it from Turquoise Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513638008"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "1ca67447015f21d988c3d13de96d7263c3afe4ae7f91c77963c8bb60f4d525c6"
+      }
+    },
+    {
+      "id": "research_hn_sea_star_channel",
+      "name": "Sea Star Channel",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/turquoise-bay-resort-im-here-now-and-really-liking-it.565188/",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/turquoise-bay-resort-subway-watersports-august-2017.549935/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.4004173,
+        "lon": -86.4290394,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.4004173,
+            "lon": -86.4290394,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this north-east mooring SEASTAR CHANNEL. Two ScubaBoard reports dived it from Turquoise Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513638008"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "51b38a2127dd41ac7dd99dd22ba03366ba382ec66fa87c5d2ec5a743360a8d4b"
+      }
+    },
+    {
+      "id": "research_hn_white_hole_milton_bight",
+      "name": "White Hole (Milton Bight)",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://scubaboard.com/community/threads/turquoise-bay-resort-im-here-now-and-really-liking-it.565188/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.4053901,
+        "lon": -86.41597,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.4053901,
+            "lon": -86.41597,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Milton Bight mooring WHITEHOLE. A ScubaBoard report dived White Hole from Turquoise Bay. Another White Hole lies off Sandy Bay; this one is on the north-east shore.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/156933764"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "aac9614fc53d2a967259b71e4db139be98efcd4e3fdeedd7e6952c88c3cdabaf"
+      }
+    },
+    {
+      "id": "research_hn_moray_lagoon",
+      "name": "Moray Lagoon",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://roatan.westbaytours.com/roatan-dive-sites-your-guidebook-wont-tell-you-about/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.37582,
+        "lon": -86.481261,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.37582,
+            "lon": -86.481261,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Palmetto mooring. West Bay Tours describes Moray Lagoon as a wall near Pristine Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403402"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "503d3968ffaf98804e21a23ffa5e8a8ed4a3e56f1926fe6a975420a88fb28b4c"
+      }
+    },
+    {
+      "id": "research_hn_macks_wall",
+      "name": "Mack's Wall",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://diveotion.com/scuba-diving-in-roatan/",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.333345,
+        "lon": -86.5720594,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.333345,
+            "lon": -86.5720594,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Sandy Bay mooring. A diver's blog reached Mack's Wall from a dive north of the El Aguila wreck off Sandy Bay.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718857"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "ffbf52809e0ed8e5048ba2605102ff8c08ab05bfd53d47287ea33f8652007b44"
+      }
+    },
+    {
+      "id": "research_hn_ironshore",
+      "name": "Ironshore",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/FantasyIsland_BayIslandsRoatan_report_6132.html",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.35907,
+        "lon": -86.420402,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.35907,
+            "lon": -86.420402,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this south-shore mooring near CoCo View. An Undercurrent reader based at Fantasy Island dived from Ironshore to Anka's Place, which lies about 470 m away.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/513403491"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "cb249652a3785fe32d73948ec541aef534175b98629f9cacdbcb80429cc6ae72"
+      }
+    },
+    {
+      "id": "research_hn_pirates_point",
+      "name": "Pirates Point",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/FantasyIsland_BayIslandsRoatan_report_6132.html",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3601699,
+        "lon": -86.4119399,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.3601699,
+            "lon": -86.4119399,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Parrot Tree mooring PIRATE'S P0INT. An Undercurrent reader based at Fantasy Island lists Pirates Point among the boat dives.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718334"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "29b01e33312089032b928cdae443a090df56d7a02ebc8f9fb920d3ad905e81e1"
+      }
+    },
+    {
+      "id": "research_hn_connies_dream",
+      "name": "Connie's Dream",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/FantasyIsland_BayIslandsRoatan_report_6132.html",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.32366,
+        "lon": -86.48381,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.32366,
+            "lon": -86.48381,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Brick Bay mooring C0NNIE'S DREAM. An Undercurrent reader based at Fantasy Island lists it among the boat dives.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/152303958"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "b6c52c253112604e1514ad1c5155ad56412eae033f604afe78061ed6ef552451"
+      }
+    },
+    {
+      "id": "research_hn_mongoose",
+      "name": "Mongoose",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "http://www.marblehillfarms.com/activities/diving/dive-sites/",
+            "read": "2026-12-11",
+            "archive": "https://web.archive.org/web/20110704122457/http://www.marblehillfarms.com/activities/diving/dive-sites/"
+          },
+          {
+            "url": "https://www.tortugadivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.424417,
+        "lon": -86.3559,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.424417,
+            "lon": -86.3559,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Punta Blanca mooring MANGOOSE. Marble Hill's archived site list names Mongoose, and Tortuga Dive Center describes Mangoose as a cavern dive.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718301"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "6cec93092063e69c8076e960cc5e77be43569f86331137c2abbf0422f6bf8310"
+      }
+    },
+    {
+      "id": "research_hn_two_crabs",
+      "name": "Two Crabs",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/TropicalIslandDivers_Roatan_report_11362.html",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.425857,
+        "lon": -86.3571177,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.425857,
+            "lon": -86.3571177,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Punta Blanca mooring. An Undercurrent reader lists Two Crabs among the east-end sites of the Punta Blanca operator.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718301"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "133af12a674b8e0955069e42ad92bc5122d3572605577e98703d295e463af137"
+      }
+    },
+    {
+      "id": "research_hn_lindas_garden",
+      "name": "Linda's Garden",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/DivePangea_Roatan_report_11341.html",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.438437,
+        "lon": -86.287874,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.438437,
+            "lon": -86.287874,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Camp Bay mooring. An Undercurrent reader lists Linda's Garden among the Camp Bay operator's sites.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/627841705"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "ef691c9f88f66f857f0d3810c3fd96dbd7ad296282dacd80a3f59ad173ce2eef"
+      }
+    },
+    {
+      "id": "research_hn_puma_posse_pass",
+      "name": "Puma Posse Pass",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.undercurrent.org/UCnow/dive_reviews/Honduras/DivePangea_Roatan_report_11341.html",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.438271,
+        "lon": -86.291731,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.438271,
+            "lon": -86.291731,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Camp Bay mooring. An Undercurrent reader lists Puma Posse among the Camp Bay operator's sites.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/627841705"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": true,
+        "facts": "6e00bb222d7d10c7182d90cb0d4c9905e19d414bf369e8bdebd0666c44c2eb51"
+      }
+    },
+    {
+      "id": "research_hn_fort_morgan_wall",
+      "name": "Fort Morgan Wall",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.fortmorgancay.com/diving",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.40283,
+        "lon": -86.27876,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.40283,
+            "lon": -86.27876,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Port Royal mooring. The Fort Morgan Cay rental names a Fort Cay Wall beside its island in Port Royal bay; the names differ, so this one needs a close look.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718402"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": false,
+        "facts": "4f07b5dedf882d87831bf761c90639b304bdf9e82136dd1a665f4bfe3dd5cbfa"
+      }
+    },
+    {
+      "id": "research_hn_casablanca",
+      "name": "Casablanca",
+      "area": "Roatan",
+      "country_code": "HN",
+      "named": {
+        "place": "Roatán",
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11"
+          },
+          {
+            "url": "https://www.tortugadivecenter.com/roatan-dive-sites",
+            "read": "2026-12-11"
+          }
+        ],
+        "osm": "relation/5989963"
+      },
+      "position": {
+        "lat": 16.3713538,
+        "lon": -86.3858834,
+        "sources": [
+          {
+            "url": "https://www.roatanmarinepark.org/resources",
+            "read": "2026-12-11",
+            "lat": 16.3713538,
+            "lon": -86.3858834,
+            "map": "https://www.google.com/maps/d/kml?mid=1VAAlEKHNYaqEzG1-mQVxQSmVTYVjdyfA&forcekml=1"
+          }
+        ]
+      },
+      "note": "The park names this Jonesville mooring. Tortuga Dive Center, based at Jonesville Point, describes Casablanca among its sites.",
+      "review": {
+        "state": "pending"
+      },
+      "withdrawn": null,
+      "checks": [
+        {
+          "name": "in_water",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "way/20718768"
+          ]
+        },
+        {
+          "name": "in_place",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": [
+            "relation/5989963"
+          ]
+        },
+        {
+          "name": "copied_point",
+          "passed": true,
+          "date": "2026-12-11",
+          "osm": []
+        }
+      ],
+      "second_pass": {
+        "date": "2026-12-11",
+        "agrees": false,
+        "facts": "f2e85f3a7868a905c9ce68f22afbd58034a4d5ecda10d58c18b83159f2d8fbe2"
       }
     },
     {
