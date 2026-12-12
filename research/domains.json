@@ -143,6 +143,50 @@
     "turquoisedivers.com": {
       "kind": "operator",
       "reason": "Turquoise Divers, dive operator naming northeast-coast sites in its own dive list; it reuses one description under several names, so only its site names are evidence; terms: privacy policy only, copyright footer"
+    },
+    "undercurrent.org": {
+      "kind": "press",
+      "reason": "Undercurrent, a consumer dive newsletter whose reader reports are first-hand trip write-ups; terms: no terms page, bare copyright line; maintainer ruling 2026-12-11"
+    },
+    "scubaboard.com": {
+      "kind": "club",
+      "reason": "ScubaBoard diver forum; trip reports by divers who made the dives; terms: posters keep copyright and license the board, no clause against reuse; maintainer ruling 2026-12-11"
+    },
+    "marblehillfarms.com": {
+      "kind": "operator",
+      "reason": "Marble Hill, the Punta Blanca resort and dive operation (Tropical Island Divers); its own site list, read through an archive copy; terms: bare copyright line; same operator as marblehillroatan.com, never confirms it; maintainer ruling 2026-12-11"
+    },
+    "marblehillroatan.com": {
+      "kind": "operator",
+      "reason": "Marble Hill resort's later site, the same operator as marblehillfarms.com and never confirming it; read through an archive copy; terms: booking policies only, no reuse clause; maintainer ruling 2026-12-11"
+    },
+    "tortugadivecenter.com": {
+      "kind": "operator",
+      "reason": "Tortuga Dive Center, a Jonesville dive shop with its own site gallery; terms: no terms page, bare all-rights-reserved footer; maintainer ruling 2026-12-11"
+    },
+    "roatanclearwater.com": {
+      "kind": "operator",
+      "reason": "Clearwater Adventures, a West Bay dive operator with its own site list; terms: privacy policy only, no reuse clause; maintainer ruling 2026-12-11"
+    },
+    "roatandivingnativesons.com": {
+      "kind": "operator",
+      "reason": "Native Sons, a West End dive shop listing its marine park dives; terms: none found; maintainer ruling 2026-12-11"
+    },
+    "diveotion.com": {
+      "kind": "other",
+      "reason": "a diver's first-hand blog of Roatan dives made with a West End shop; terms: disclaimer and privacy policy, bare copyright line; maintainer ruling 2026-12-11"
+    },
+    "westbaytours.com": {
+      "kind": "operator",
+      "reason": "West Bay Tours, a West Bay tour and dive seller whose dive professional writes about sites they dive; terms: no terms page, bare copyright line; maintainer ruling 2026-12-11"
+    },
+    "turtlestravel.com": {
+      "kind": "other",
+      "reason": "a couple's first-hand travel blog of dives with a Turquoise Bay operator; terms: no terms page, bare all-rights-reserved footer; maintainer ruling 2026-12-11"
+    },
+    "fortmorgancay.com": {
+      "kind": "other",
+      "reason": "Fort Morgan Cay, an island rental in Port Royal bay that books east-end dives; terms: none found; maintainer ruling 2026-12-11"
     }
   },
   "cite_only": {
