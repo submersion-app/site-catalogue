@@ -124,6 +124,8 @@ class _Places:
         return {"ID": "Indonesia", "GB": "United Kingdom", "MY": "Malaysia"}.get(code)
 
     def place(self, lat, lon):
+        if 19 < lat < 21 and -88 < lon < -87:
+            return Place("MX", "Mexico", "Quintana Roo", None, False, False)
         return self.special.get((round(lat, 1), round(lon, 1)), self.default)
 
     def settle(self, geocoded, lat, lon):
@@ -517,6 +519,11 @@ class MainTest(unittest.TestCase):
                     "<metadata>Maryland</metadata>", encoding="utf-8"
                 )
         output = io.StringIO()
+        if "opencaves" not in arguments:
+            if "--without" in arguments:
+                arguments = (*arguments, "opencaves")
+            else:
+                arguments = (*arguments, "--without", "opencaves")
         with redirect_stdout(output):
             code = merge.main(
                 ["--cache", str(self.cache), "--out", str(self.out), *arguments],
@@ -540,7 +547,8 @@ class MainTest(unittest.TestCase):
         fresh = Path(self._tmp.name) / "not" / "there"
         with redirect_stdout(io.StringIO()):
             code = merge.main(
-                ["--cache", str(self.cache), "--out", str(fresh)],
+                ["--cache", str(self.cache), "--out", str(fresh),
+                 "--without", "opencaves"],
                 places=_Places(), curated=_CURATED, research=_NO_RESEARCH,
             )
         self.assertEqual(code, 0)
@@ -561,7 +569,7 @@ class MainTest(unittest.TestCase):
         with redirect_stdout(output):
             code = merge.main(
                 ["--cache", str(self.cache), "--out", str(fresh),
-                 "--previous", str(previous)],
+                 "--previous", str(previous), "--without", "opencaves"],
                 places=_Places(), curated=_CURATED, research=_NO_RESEARCH,
             )
         self.assertEqual(code, 0)
@@ -668,7 +676,8 @@ class MainTest(unittest.TestCase):
         with mock.patch.object(merge, "DEFAULT_OUT", default), \
                 redirect_stdout(output):
             code = merge.main(
-                ["--cache", str(self.cache), "--open-only"],
+                ["--cache", str(self.cache), "--open-only", "--without",
+                 "opencaves"],
                 places=_Places(),
                 curated=_CURATED,
                 research=_NO_RESEARCH,
@@ -696,7 +705,7 @@ class MainTest(unittest.TestCase):
             with redirect_stdout(output):
                 code = merge.main(
                     ["--cache", str(self.cache), "--open-only",
-                     "--out", str(self.out)],
+                     "--out", str(self.out), "--without", "opencaves"],
                     places=_Places(),
                     curated=_CURATED,
                     research=_NO_RESEARCH,

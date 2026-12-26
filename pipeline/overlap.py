@@ -54,7 +54,8 @@ RANK = [
     ("nms_ie", "register"),
     ("osm", "register"),
     ("wikidata", "register"),
-] + [(source, "register") for source in OWN_TERMS_SOURCES] + [
+] + [(source, "register") for source in OWN_TERMS_SOURCES if source != "opencaves"] + [
+    ("opencaves", "site"),
     ("research", "site"),
 ]
 

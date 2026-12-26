@@ -50,6 +50,7 @@ import records as rec  # noqa: E402
 import src_awois  # noqa: E402
 import src_ireland  # noqa: E402
 import src_osm  # noqa: E402
+import src_opencaves  # noqa: E402
 import src_reefs  # noqa: E402
 import src_research  # noqa: E402
 import src_ukho  # noqa: E402
@@ -82,6 +83,7 @@ SOURCE_STEPS = {
     "fknms": src_reefs.fknms_records,
     "wikidata_sites": src_wikidata.site_records,
     "wikidata_wrecks": src_wikidata.wreck_records,
+    "opencaves": src_opencaves.records,
 }
 
 # New Jersey's and Maryland's metadata: read from the cache, shipped beside
@@ -127,7 +129,7 @@ def _curated_working(entry: dict) -> dict:
     (wreck, wall, reef) or an entry (shore)."""
     kind = entry.get("kind")
     is_entry = bool(map_entry(kind))
-    return rec.working(
+    record = rec.working(
         id=entry["id"],
         name=entry["name"],
         lat=entry.get("latitude"),
@@ -135,13 +137,18 @@ def _curated_working(entry: dict) -> dict:
         source="curated",
         kind="site",
         source_ref=entry.get("source"),
-        types=[kind] if kind and not is_entry else [],
+        types=entry.get("types") or ([kind] if kind and not is_entry else []),
         max_depth=entry.get("depthM"),
         description=entry.get("description"),
         region=entry.get("region"),
         website=entry.get("website"),
-        entry_type=kind if is_entry else None,
+        entry_type=(", ".join(entry.get("entry", []))
+                    if entry.get("entry") else (kind if is_entry else None)),
+        hazards=entry.get("hazards"),
+        water_type=entry.get("water_type"),
     )
+    record["difficulty"] = entry.get("difficulty")
+    return record
 
 
 def _catalogue_record(record: dict, places, curated_countries: dict) -> dict:
@@ -193,6 +200,7 @@ def _catalogue_record(record: dict, places, curated_countries: dict) -> dict:
             # Site types first: the format sorts type ids from the rest.
             "features": record["types"] + record["features"],
             "entry_type": record["entry_type"],
+            "difficulty": record.get("difficulty"),
             "hazards": record["hazards"],
             "description": record["description"],
             "website": record["website"],
@@ -500,6 +508,9 @@ def main(argv=None, *, places=None, curated=None, research=None) -> int:
     fetched: list[str] = []
     for key in sorted(SOURCE_STEPS):
         if key in arguments.without:
+            continue
+        if key == "opencaves":
+            snapshots[key] = src_opencaves.load()
             continue
         try:
             snapshot = read_snapshot(key, arguments.cache)

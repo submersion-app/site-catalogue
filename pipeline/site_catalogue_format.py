@@ -163,6 +163,17 @@ SOURCES = {
             "the N.C. Division of Marine Fisheries."
         ),
     },
+    "opencaves": {
+        "name": "OpenCaves cave information",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "OpenCaves and contributors",
+        "own_terms": (
+            "Available under CC BY-SA 4.0; credit OpenCaves and "
+            "contributors. Tak Be Luum's approximate coordinates are "
+            "separately attributed to ReefWander and are not GPS verified."
+        ),
+    },
 }
 
 # The sources whose records are not offered under the ODbL.
@@ -279,7 +290,7 @@ TRUST_LEVELS = ("verified", "researched")
 # from a register: every record of theirs is `researched`, and every
 # record of any other source `verified`, except one its mapper marked
 # unverified, which ships `researched` from a map (src_osm.is_unverified).
-RESEARCHED_SOURCES = ("curated", "research")
+RESEARCHED_SOURCES = ("curated", "research", "opencaves")
 
 # Why a researched record was withdrawn from the catalogue.
 WITHDRAWAL_REASONS = ("position", "not_a_site", "duplicate", "other")
