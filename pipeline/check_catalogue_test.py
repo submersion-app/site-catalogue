@@ -19,7 +19,9 @@ sys.path[:0] = [_HERE, *(os.path.join(os.path.dirname(_HERE), _d) for _d in ("pi
 
 import check_catalogue  # noqa: E402
 import merge  # noqa: E402
+import site_catalogue_format as fmt  # noqa: E402
 import snapshots  # noqa: E402
+import src_research  # noqa: E402
 from merge_test import _CURATED, _NO_RESEARCH, _Places, _snapshots  # noqa: E402
 
 
@@ -42,6 +44,21 @@ class CheckCatalogueTest(unittest.TestCase):
         self.built = self.catalogue.read_bytes()
         self.out = self.root / "out"
         self.summary = self.root / "summary.md"
+
+    def _commit(self, *extra, **inputs):
+        """Rebuilds the committed catalogue from changed [inputs], as a
+        pull request that changes a source does."""
+        self.inputs.update(inputs)
+        with redirect_stdout(io.StringIO()):
+            code = merge.main(
+                ["--cache", str(self.cache), "--out", str(self.committed), *extra], **self.inputs
+            )
+        self.assertEqual(code, 0)
+
+    def _withdrawn(self, **more):
+        return src_research.ResearchBatch(withdrawn={
+            "curated_shore": {"reason": fmt.WITHDRAWAL_REASONS[0], "date": "2026-12-01", **more},
+        })
 
     def _check(self, *extra):
         """Runs the check; returns its exit code and what it printed."""
@@ -106,6 +123,44 @@ class CheckCatalogueTest(unittest.TestCase):
         code, printed = self._check("--previous", str(base))
         self.assertEqual(code, 0)
         self.assertIn("Ids new: 1", printed)
+
+    def test_a_catalogue_whose_open_only_build_stops_fails(self):
+        # The full catalogue holds the replacement; the ODbL one leaves the
+        # own-terms sources out, so its withdrawal points at nothing.
+        replacement = next(
+            site["id"] for site in json.loads(self.built)["sites"]
+            if site["source"] in fmt.OWN_TERMS_SOURCES
+        )
+        self._commit(research=self._withdrawn(replaced_by=replacement))
+        code, _ = self._check()
+        self.assertEqual(code, 2)
+        self.assertIn(replacement, self.summary.read_text("utf-8"))
+        self.assertFalse(self.out.exists())
+
+    def test_a_site_gone_since_the_last_release_stops_it(self):
+        # Withdrawn by one change, then taken out with its withdrawal by the
+        # next: the base no longer ships it, the last release still does.
+        released = self.root / "released.json"
+        released.write_bytes(self.built)
+        self._commit(research=self._withdrawn())
+        base = self.root / "base.json"
+        base.write_bytes(self.catalogue.read_bytes())
+        self._commit(
+            curated=[entry for entry in _CURATED if entry["id"] != "curated_shore"],
+            research=_NO_RESEARCH,
+        )
+        code, printed = self._check("--previous", str(base))
+        self.assertEqual(code, 0, printed)
+        code, _ = self._check("--previous", str(base), "--released", str(released))
+        self.assertEqual(code, 2)
+        self.assertIn("curated_shore", self.summary.read_text("utf-8"))
+
+    def test_a_catalogue_the_next_release_would_publish_passes(self):
+        released = self.root / "released.json"
+        released.write_bytes(self.built)
+        code, printed = self._check("--released", str(released))
+        self.assertEqual(code, 0, printed)
+        self.assertFalse(self.out.exists())
 
 
 if __name__ == "__main__":

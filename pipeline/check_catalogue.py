@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Checks that the committed catalogue is the one its snapshot set builds.
+"""Checks that the committed catalogue is the one its snapshot set builds,
+and that the next release would take it.
 
     python3.14 pipeline/check_catalogue.py --out DIR
-        [--previous BASE/site_catalogue.json] [--summary PATH]
+        [--previous BASE/site_catalogue.json]
+        [--released LAST_RELEASE/site_catalogue.json] [--summary PATH]
 
 A release publishes only what its snapshot set reproduces, byte for byte
 (release.py). This runs the same comparison on a pull request, so a
@@ -13,9 +15,15 @@ Restore the set catalogue/SNAPSHOTS names first (snapshot_sets.py). The
 committed files are never changed: when they differ, the rebuilt ones are
 written to --out, ready to copy over them. `--previous` is the catalogue
 the pull request would replace: a researched or curated site that leaves it
-without a withdrawal stops the merge, as it would stop the release.
+without a withdrawal stops the merge.
 
-Exit codes: 0 the catalogue matches, 1 it differs, 2 the merge stopped.
+The rebuilt catalogue then goes through the release's own build
+(release.build_release), which also writes the open-only catalogue.
+`--released` is the last release's catalogue, which that build compares
+with: it can still ship a site the base branch has already dropped.
+
+Exit codes: 0 the catalogue matches, 1 it differs, 2 the merge stopped or a
+release would.
 """
 
 import argparse
@@ -47,6 +55,8 @@ def main(argv=None, **inputs) -> int:
     parser.add_argument("--cache", type=Path, default=CACHE_DIR)
     parser.add_argument("--previous", type=Path, default=None,
                         help="the catalogue file the committed one replaces")
+    parser.add_argument("--released", type=Path, default=None,
+                        help="the last release's catalogue file")
     parser.add_argument("--summary", type=Path, default=None,
                         help="a file to append the verdict to, in Markdown")
     arguments = parser.parse_args(argv)
@@ -58,7 +68,7 @@ def main(argv=None, **inputs) -> int:
                 summary.write(f"{text}\n")
 
     with tempfile.TemporaryDirectory() as folder:
-        rebuilt = Path(folder)
+        rebuilt = Path(folder) / "rebuilt"
         previous = arguments.previous or arguments.committed / merge.CATALOGUE_FILE
         output = io.StringIO()
         with contextlib.redirect_stdout(output):
@@ -73,6 +83,16 @@ def main(argv=None, **inputs) -> int:
                 "The merge stopped, so the catalogue could not be checked:\n\n"
                 f"```\n{output.getvalue().strip()}\n```"
             )
+            return 2
+        # Asked of the rebuilt files, not the committed ones: files that a
+        # release would refuse are not worth offering.
+        try:
+            release.build_release(
+                arguments.cache, Path(folder) / "release", rebuilt,
+                previous=arguments.released, **inputs,
+            )
+        except RuntimeError as error:
+            verdict(f"The next release would stop on this catalogue:\n\n```\n{str(error).strip()}\n```")
             return 2
         differing = release.differing_files(arguments.committed, rebuilt)
         if not differing:

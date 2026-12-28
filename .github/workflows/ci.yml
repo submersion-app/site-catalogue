@@ -30,9 +30,10 @@ jobs:
       - name: No em-dash or en-dash as punctuation
         run: python3.14 pipeline/no_dashes.py
 
-  # The committed catalogue must be the one its snapshot set builds, or the
-  # next release stops. Read-only, so it runs the same for a fork: when the
-  # files differ it attaches the right ones and never commits them.
+  # The committed catalogue must be the one its snapshot set builds, and one
+  # the release's own build takes, or the next release stops. Read-only, so
+  # it runs the same for a fork: when the files differ it attaches the right
+  # ones and never commits them.
   catalogue:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -48,12 +49,21 @@ jobs:
           python-version: "3.14"
       - name: Restore the snapshot set the catalogue was built from
         run: python3.14 pipeline/snapshot_sets.py restore "$(cat catalogue/SNAPSHOTS)"
+      - name: Fetch the last release's catalogue to compare with
+        run: |
+          set -euo pipefail
+          last="$(gh release list --limit 500 --json tagName -q '[.[].tagName | select(startswith("snapshots-") | not)] | first // empty')"
+          if [ -n "$last" ]; then
+            gh release download "$last" --pattern site_catalogue.json --dir build/released
+            echo "RELEASED=build/released/site_catalogue.json" >> "$GITHUB_ENV"
+          fi
       - name: Rebuild the catalogue and compare
         id: rebuild
         run: |
           mkdir -p build
           git show HEAD^1:catalogue/site_catalogue.json > build/base.json
           python3.14 pipeline/check_catalogue.py --previous build/base.json \
+            ${RELEASED:+--released "$RELEASED"} \
             --out build/catalogue --summary "$GITHUB_STEP_SUMMARY"
       - name: Offer the rebuilt files
         if: failure() && steps.rebuild.conclusion == 'failure'
@@ -63,6 +73,9 @@ jobs:
           path: build/catalogue/
           if-no-files-found: ignore
           retention-days: 7
+      # They were built from the pull request merged with main, so a branch
+      # that is behind takes main first: without it the copied files would
+      # conflict with main's.
       - name: Say how to take them
         if: failure() && steps.rebuild.conclusion == 'failure'
         run: |
@@ -72,6 +85,7 @@ jobs:
             echo "They are attached to this run as \`site-catalogue\`. In a clone with the pull request's branch checked out:"
             echo
             echo '```bash'
+            echo "git pull --no-rebase --no-edit ${{ github.server_url }}/${{ github.repository }} main"
             echo "gh run download ${{ github.run_id }} --repo ${{ github.repository }} --name site-catalogue --dir build/rebuilt-${{ github.run_id }}"
             echo "cp build/rebuilt-${{ github.run_id }}/* catalogue/"
             echo '```'

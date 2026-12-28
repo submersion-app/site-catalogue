@@ -3,8 +3,8 @@ name: Refresh registers
 # Monthly: fetch every source, publish the snapshot set, rebuild the
 # catalogue and open a PR with it. A source that fails is reused from the
 # previous set and named in the PR. A PR opened with the built-in token
-# starts no other workflow, so this job runs the tests and the checker
-# itself before opening it.
+# starts no other workflow, so this job runs the tests and the checker, and
+# checks that the published set rebuilds the catalogue, before opening it.
 
 on:
   schedule:
@@ -68,6 +68,14 @@ jobs:
           gh release create "${{ steps.tags.outputs.tag }}" build/snapshots/* \
             --title "${{ steps.tags.outputs.tag }}" \
             --notes "Raw source downloads for the catalogue built on this date. Each file's terms are in its TERMS.txt; own-terms files are not part of the ODbL database."
+
+      # From the published set, not the cache the merge read: that is all a
+      # release has.
+      - name: Check the published set rebuilds the catalogue
+        run: |
+          python3.14 pipeline/snapshot_sets.py restore "${{ steps.tags.outputs.tag }}" --cache build/restored
+          python3.14 pipeline/check_catalogue.py --cache build/restored \
+            --out build/catalogue --summary "$GITHUB_STEP_SUMMARY"
 
       - name: Open the refresh PR
         run: |

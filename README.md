@@ -56,9 +56,11 @@ The merge compares against the committed catalogue and stops when a
 researched or curated record would leave it without a withdrawal.
 
 CI rebuilds the catalogue on every pull request and fails when the committed
-files are not what the set builds. It then attaches the rebuilt ones to the
-run as `site-catalogue`, so a change can be pushed without rebuilding it
-locally: download them, copy them into `catalogue/` and commit them unedited.
+files are not what the set builds, or when the next release would stop on
+them. When they differ it attaches the rebuilt ones to the run as
+`site-catalogue`, so a change can be pushed without rebuilding it locally:
+merge `main` into the branch, download them, copy them into `catalogue/` and
+commit them unedited.
 The same check, after restoring the set:
 `python3.14 pipeline/check_catalogue.py --out build/catalogue`.
 
