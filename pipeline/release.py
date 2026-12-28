@@ -43,7 +43,7 @@ RELEASE_FILES = (
     "countries.json",
 )
 # The files the merge writes, compared with the committed catalogue.
-_BUILT = RELEASE_FILES[:4]
+BUILT_FILES = RELEASE_FILES[:4]
 
 
 class NotReproducible(RuntimeError):
@@ -57,6 +57,17 @@ def _merge(argv: list[str], inputs: dict) -> str:
     if code != 0:
         raise RuntimeError(f"the merge stopped:\n{output.getvalue()}")
     return output.getvalue()
+
+
+def differing_files(committed: Path, rebuilt: Path) -> list[str]:
+    """The names of the merge's files that are not the same, byte for byte,
+    in both folders, or that only one of them holds."""
+    return [
+        name for name in BUILT_FILES
+        if (committed / name).exists() != (rebuilt / name).exists()
+        or ((rebuilt / name).exists()
+            and (rebuilt / name).read_bytes() != (committed / name).read_bytes())
+    ]
 
 
 def build_release(
@@ -77,12 +88,7 @@ def build_release(
         output = _merge(["--cache", str(cache), "--out", str(rebuilt), *compared], inputs)
         if report is not None:
             report.append(output)
-        differing = [
-            name for name in _BUILT
-            if (committed / name).exists() != (rebuilt / name).exists()
-            or ((rebuilt / name).exists()
-                and (rebuilt / name).read_bytes() != (committed / name).read_bytes())
-        ]
+        differing = differing_files(committed, rebuilt)
         if differing:
             raise NotReproducible(
                 "the snapshot set does not rebuild the committed "
@@ -90,7 +96,7 @@ def build_release(
             )
         _merge(["--cache", str(cache), "--out", str(open_only), "--open-only"], inputs)
         out.mkdir(parents=True, exist_ok=True)
-        for name in _BUILT:
+        for name in BUILT_FILES:
             if (rebuilt / name).exists():
                 shutil.copyfile(rebuilt / name, out / name)
         shutil.copyfile(open_only / "site_catalogue.json", out / "site_catalogue_open.json")
