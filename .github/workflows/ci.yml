@@ -9,8 +9,10 @@ on:
 permissions:
   contents: read
 
+# A pull request's newer run replaces its older one. Each push to main keeps
+# its own: it is compared with main before that push, so no later run covers it.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
   cancel-in-progress: true
 
 jobs:
@@ -40,7 +42,8 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      # Two commits deep: the first parent is the base branch.
+      # Two commits deep: a pull request is checked out merged with main, and
+      # the first parent of that merge is main.
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
@@ -57,11 +60,20 @@ jobs:
             gh release download "$last" --pattern site_catalogue.json --dir build/released
             echo "RELEASED=build/released/site_catalogue.json" >> "$GITHUB_ENV"
           fi
+      # A push can hold several commits, so the parent of its last one is not
+      # what main shipped before it.
+      - name: Find the catalogue this change replaces
+        env:
+          PUSHED_OVER: ${{ github.event_name == 'push' && github.event.before || '' }}
+        run: |
+          mkdir -p build
+          if [ -n "$PUSHED_OVER" ]; then
+            git fetch --no-tags --depth=1 origin "$PUSHED_OVER"
+          fi
+          git show "${PUSHED_OVER:-HEAD^1}:catalogue/site_catalogue.json" > build/base.json
       - name: Rebuild the catalogue and compare
         id: rebuild
         run: |
-          mkdir -p build
-          git show HEAD^1:catalogue/site_catalogue.json > build/base.json
           python3.14 pipeline/check_catalogue.py --previous build/base.json \
             ${RELEASED:+--released "$RELEASED"} \
             --out build/catalogue --summary "$GITHUB_STEP_SUMMARY"
