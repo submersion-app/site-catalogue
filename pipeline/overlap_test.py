@@ -316,6 +316,10 @@ class OwnTermsTest(unittest.TestCase):
         ranked = {source for source, _ in overlap.RANK}
         for source in overlap.OWN_TERMS_SOURCES:
             self.assertIn(source, ranked)
+        self.assertEqual(
+            [key for key in overlap.RANK if key[0] == "opencaves"],
+            [("opencaves", "site")],
+        )
         with self.assertRaises(ValueError):
             overlap.resolve([_r("mystery", "x_1", "Alpha")])
 

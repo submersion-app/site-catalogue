@@ -160,7 +160,8 @@ class ResearchInMainTest(unittest.TestCase):
             "curated_shore": {"reason": "not_a_site", "date": "2026-12-01"}})
         with redirect_stdout(io.StringIO()) as printed:
             code = merge.main(
-                ["--cache", str(cache), "--out", str(out)],
+                ["--cache", str(cache), "--out", str(out),
+                 "--without", "opencaves"],
                 places=_Places(), curated=_CURATED, research=batch,
             )
         self.assertEqual(code, 0)
@@ -185,7 +186,8 @@ class ResearchInMainTest(unittest.TestCase):
             "replaced_by": "research_id_pending"}})
         with redirect_stdout(io.StringIO()) as printed:
             code = merge.main(
-                ["--cache", str(cache), "--out", str(out)],
+                ["--cache", str(cache), "--out", str(out),
+                 "--without", "opencaves"],
                 places=_Places(), curated=_CURATED, research=batch,
             )
         self.assertEqual(code, 2)
@@ -204,7 +206,8 @@ class ResearchInMainTest(unittest.TestCase):
         (out / "site_catalogue.json").write_text(previous, encoding="utf-8")
         with redirect_stdout(io.StringIO()) as printed:
             code = merge.main(
-                ["--cache", str(cache), "--out", str(out)],
+                ["--cache", str(cache), "--out", str(out),
+                 "--without", "opencaves"],
                 places=_Places(), curated=_CURATED, research=_batch([]),
             )
         self.assertEqual(code, 2)

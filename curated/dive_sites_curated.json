@@ -713,5 +713,28 @@
     "depthM": 9,
     "kind": "reef",
     "source": "https://thescubadirectory.com/divesiteprofile/Coral-Gardens-Grand-Turk-Turks-and-Caicos-Islands-Dive-Site"
+  },
+  {
+    "id": "curated_mexico_maravilla",
+    "name": "Cenote Maravilla",
+    "description": "Open, bottle-shaped cenote on the Ruta de los Cenotes with a deep halocline and mostly open technical diving; access is arranged through local operators.",
+    "latitude": 20.868044,
+    "longitude": -87.024909,
+    "country": "Mexico",
+    "region": "Quintana Roo",
+    "website": "https://thecenoteguy.com/cenote-maravilla/",
+    "depthM": 44,
+    "kind": "cenote",
+    "types": [
+      "cenote",
+      "cave"
+    ],
+    "entry": [
+      "shore"
+    ],
+    "difficulty": "technical",
+    "water_type": "fresh",
+    "hazards": "Overhead environment; Depth beyond recreational limits nearby. Permit or fee may be needed.",
+    "source": "https://archiv.ub.uni-heidelberg.de/volltextserver/27813/1/Ritter_2019_PhD_Hells_Bells.pdf#page=24"
   }
 ]

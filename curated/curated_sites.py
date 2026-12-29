@@ -6,7 +6,9 @@ researched sites, and `pipeline/merge.py` reads it on every run
 so they survive.
 
 Each curated entry carries a site's name, description and position plus
-`source` (where its position came from), `depthM` and `kind`. All of them
+`source` (where its position came from), `depthM` and `kind`. Optional
+`types`, `entry`, `difficulty`, `water_type` and `hazards` preserve the
+diving details supplied for newer entries. All of them
 reach the catalogue: the source as the record's `source_ref`, the depth as
 its maximum depth, and the kind as a site type (wreck, wall, reef) or an
 entry (shore). Descriptions are our own words; positions come from public
@@ -31,6 +33,7 @@ CURATED_COUNTRY_CODES = {
     "Honduras": "HN",
     "Turks and Caicos Islands": "TC",
     "United States": "US",
+    "Mexico": "MX",
 }
 
 
@@ -69,4 +72,12 @@ def validate(curated: list[dict]) -> list[str]:
             "https://"
         ):
             problems.append(f"{site_id}: source must be an https link")
+        if set(entry.get("types") or ()) & {"cave", "cavern"}:
+            hazards = entry.get("hazards")
+            if not isinstance(hazards, str) or not hazards.strip():
+                problems.append(f"{site_id}: cave/cavern needs a hazard line")
+            elif "overhead environment" not in hazards.casefold():
+                problems.append(
+                    f"{site_id}: cave/cavern hazard line must mention overhead environment"
+                )
     return problems

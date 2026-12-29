@@ -41,7 +41,10 @@ class BuildReleaseTest(unittest.TestCase):
         # The committed catalogue, as the merge last wrote it.
         self.committed = root / "committed"
         with redirect_stdout(io.StringIO()):
-            code = merge.main(["--cache", str(self.cache), "--out", str(self.committed)], **self.inputs)
+            code = merge.main(
+                ["--cache", str(self.cache), "--out", str(self.committed)],
+                **self.inputs,
+            )
         self.assertEqual(code, 0)
         self.out = root / "release"
 

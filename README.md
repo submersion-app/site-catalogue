@@ -14,9 +14,9 @@ ships.
 
 - **The catalogue** is a database under the
   [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/),
-  because it includes OpenStreetMap data. Four sources allow reuse only on
+  because it includes OpenStreetMap data. Five sources allow reuse only on
   their own terms and are not part of the ODbL database: New Jersey, North
-  Carolina, Texas and Hawaii reefs. See [LICENSE-DATA.md](LICENSE-DATA.md).
+  Carolina, Texas and Hawaii reefs, and OpenCaves. See [LICENSE-DATA.md](LICENSE-DATA.md).
 - **The code** is under the GNU General Public License v3.0, as the app is.
   See [LICENSE](LICENSE).
 

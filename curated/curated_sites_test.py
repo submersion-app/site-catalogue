@@ -45,6 +45,18 @@ class ValidateTest(unittest.TestCase):
     def test_a_good_entry_passes(self):
         self.assertEqual(curated_sites.validate([_curated()]), [])
 
+    def test_a_cave_needs_an_overhead_hazard(self):
+        problems = curated_sites.validate(
+            [_curated(types=["cenote", "cave"], hazards="Deep water")]
+        )
+        self.assertIn("overhead environment", "\n".join(problems))
+
+    def test_a_cave_needs_a_hazard_line(self):
+        problems = curated_sites.validate(
+            [_curated(types=["cenote", "cave"], hazards="")]
+        )
+        self.assertIn("needs a hazard line", "\n".join(problems))
+
     def test_a_country_without_a_known_code_is_a_problem(self):
         problems = curated_sites.validate([_curated(country="Atlantis")])
 
@@ -73,8 +85,18 @@ class ShippedDataTest(unittest.TestCase):
     def test_the_curated_file_is_valid(self):
         curated = curated_sites.load_curated()
 
-        self.assertGreater(len(curated), 0)
+        self.assertGreaterEqual(len(curated), 1)
+        self.assertEqual(
+            sum(entry["id"].startswith("curated_mexico_") for entry in curated),
+            1,
+        )
         self.assertEqual(curated_sites.validate(curated), [])
+        self.assertEqual(
+            {entry["id"] for entry in curated if entry["id"].startswith("curated_mexico_")},
+            {"curated_mexico_maravilla"},
+        )
+        maravilla = next(entry for entry in curated if entry["id"] == "curated_mexico_maravilla")
+        self.assertIn("overhead environment", maravilla["hazards"].casefold())
 
     def test_the_merge_reads_the_curated_file(self):
         # Curated sites survive every harvest because the merge loads this
