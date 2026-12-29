@@ -3,8 +3,9 @@ name: Refresh registers
 # Monthly: fetch every source, publish the snapshot set, rebuild the
 # catalogue and open a PR with it. A source that fails is reused from the
 # previous set and named in the PR. A PR opened with the built-in token
-# starts no other workflow, so this job runs the tests and the checker
-# itself before opening it.
+# starts no other workflow, so this job runs the tests and the checker, and
+# checks that the published set rebuilds the catalogue and that a release
+# would take it, before opening it.
 
 on:
   schedule:
@@ -68,6 +69,24 @@ jobs:
           gh release create "${{ steps.tags.outputs.tag }}" build/snapshots/* \
             --title "${{ steps.tags.outputs.tag }}" \
             --notes "Raw source downloads for the catalogue built on this date. Each file's terms are in its TERMS.txt; own-terms files are not part of the ODbL database."
+
+      - name: Fetch the last release's catalogue to compare with
+        run: |
+          set -euo pipefail
+          last="$(gh release list --limit 500 --json tagName -q '[.[].tagName | select(startswith("snapshots-") | not)] | first // empty')"
+          if [ -n "$last" ]; then
+            gh release download "$last" --pattern site_catalogue.json --dir build/released
+            echo "RELEASED=build/released/site_catalogue.json" >> "$GITHUB_ENV"
+          fi
+
+      # From the published set, not the cache the merge read: that is all a
+      # release has.
+      - name: Check the published set rebuilds the catalogue
+        run: |
+          python3.14 pipeline/snapshot_sets.py restore "${{ steps.tags.outputs.tag }}" --cache build/restored
+          python3.14 pipeline/check_catalogue.py --cache build/restored \
+            ${RELEASED:+--released "$RELEASED"} \
+            --out build/catalogue --summary "$GITHUB_STEP_SUMMARY"
 
       - name: Open the refresh PR
         run: |

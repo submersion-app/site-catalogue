@@ -9,8 +9,10 @@ on:
 permissions:
   contents: read
 
+# A pull request's newer run replaces its older one. Each push to main keeps
+# its own: it is compared with main before that push, so no later run covers it.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
   cancel-in-progress: true
 
 jobs:
@@ -29,3 +31,74 @@ jobs:
         run: python3.14 pipeline/contract.py --check
       - name: No em-dash or en-dash as punctuation
         run: python3.14 pipeline/no_dashes.py
+
+  # The committed catalogue must be the one its snapshot set builds, and one
+  # the release's own build takes, or the next release stops. Read-only, so
+  # it runs the same for a fork: when the files differ it attaches the right
+  # ones and never commits them.
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # Two commits deep: a pull request is checked out merged with main, and
+      # the first parent of that merge is main.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Restore the snapshot set the catalogue was built from
+        run: python3.14 pipeline/snapshot_sets.py restore "$(cat catalogue/SNAPSHOTS)"
+      - name: Fetch the last release's catalogue to compare with
+        run: |
+          set -euo pipefail
+          last="$(gh release list --limit 500 --json tagName -q '[.[].tagName | select(startswith("snapshots-") | not)] | first // empty')"
+          if [ -n "$last" ]; then
+            gh release download "$last" --pattern site_catalogue.json --dir build/released
+            echo "RELEASED=build/released/site_catalogue.json" >> "$GITHUB_ENV"
+          fi
+      # A push can hold several commits, so the parent of its last one is not
+      # what main shipped before it.
+      - name: Find the catalogue this change replaces
+        env:
+          PUSHED_OVER: ${{ github.event_name == 'push' && github.event.before || '' }}
+        run: |
+          mkdir -p build
+          if [ -n "$PUSHED_OVER" ]; then
+            git fetch --no-tags --depth=1 origin "$PUSHED_OVER"
+          fi
+          git show "${PUSHED_OVER:-HEAD^1}:catalogue/site_catalogue.json" > build/base.json
+      - name: Rebuild the catalogue and compare
+        id: rebuild
+        run: |
+          python3.14 pipeline/check_catalogue.py --previous build/base.json \
+            ${RELEASED:+--released "$RELEASED"} \
+            --out build/catalogue --summary "$GITHUB_STEP_SUMMARY"
+      - name: Offer the rebuilt files
+        if: failure() && steps.rebuild.conclusion == 'failure'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-catalogue
+          path: build/catalogue/
+          if-no-files-found: ignore
+          retention-days: 7
+      # They were built from the pull request merged with main, so a branch
+      # that is behind takes main first: without it the copied files would
+      # conflict with main's.
+      - name: Say how to take them
+        if: failure() && steps.rebuild.conclusion == 'failure'
+        run: |
+          [ -d build/catalogue ] || exit 0
+          {
+            echo
+            echo "They are attached to this run as \`site-catalogue\`. In a clone with the pull request's branch checked out:"
+            echo
+            echo '```bash'
+            echo "git pull --no-rebase --no-edit ${{ github.server_url }}/${{ github.repository }} main"
+            echo "gh run download ${{ github.run_id }} --repo ${{ github.repository }} --name site-catalogue --dir build/rebuilt-${{ github.run_id }}"
+            echo "cp build/rebuilt-${{ github.run_id }}/* catalogue/"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
