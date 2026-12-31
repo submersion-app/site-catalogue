@@ -35,8 +35,11 @@ Each release (tagged `YYYY.MM.DD`) carries:
 Anyone redistributing the data commercially should use `site_catalogue_open.json`.
 
 Each release's notes name the snapshot set it was built from. Snapshot sets
-are releases tagged `snapshots-YYYY-MM-DD`: every source's raw download, each
-beside a `TERMS.txt` stating its licence and credit.
+are releases tagged `snapshots-YYYY-MM-DD`: every fetched source's raw
+download, each beside a `TERMS.txt` stating its licence and credit. OpenCaves
+is not fetched and is in no set: its records are committed in
+`sources/opencaves.json`, as the researched and curated sites are committed in
+`research/` and `curated/`.
 
 ## Building
 
@@ -45,7 +48,8 @@ Python 3.14, standard library only.
 1. Fetch every source into `.cache/snapshots/` (each fetcher can be run on its
    own, as `python3.14 pipeline/src_ukho.py` and its siblings, and
    `python3.14 pipeline/places.py` for the boundaries), or restore a published
-   snapshot set.
+   snapshot set. OpenCaves has no fetcher: the merge reads the committed
+   `sources/opencaves.json`.
 2. Build: `python3.14 pipeline/merge.py`, which rewrites `catalogue/`.
 
 `catalogue/` is committed: it is the catalogue the next release publishes,
