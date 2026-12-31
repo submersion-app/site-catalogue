@@ -24,7 +24,7 @@ sentences.
 - A domain whose terms forbid copying or reuse goes on the `never` list.
   Every new domain is ruled by the maintainer once.
 - The catalogue is ODbL. A source whose terms forbid redistribution
-  contributes nothing; the four own-terms sources stay apart from the ODbL
+  contributes nothing; the five own-terms sources stay apart from the ODbL
   database (see LICENSE-DATA.md).
 - An entry that fails `research/check.py` is fixed or dropped, never forced.
 

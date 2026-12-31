@@ -20,6 +20,13 @@ widened by `docs/design/specs/2026-11-16-site-catalogue-wider-sources-design.md`
 | `evidence.py` | Reads positions, depths and domains; the hazard sentences |
 | `check.py` | The rules; CI runs it on the committed file |
 | `review.py` | The page a batch is approved from |
+| `auto_tier.py` | Which entries may be approved without the maintainer reading each one (the auto tier, below) |
+| `machine_checks.py` | The three OpenStreetMap checks the auto tier requires, run live for one entry |
+| `runs.py` | A run's tooling: which regions to research next, and how its entries are tiered and audited |
+| `regions.json` | The well-known diving areas `runs.py` ranks |
+| `runs/` | One folder per run: its report and the files it worked from |
+
+Each script's tests sit beside it as `<name>_test.py`.
 
 ## The rules in short
 
